@@ -1,6 +1,6 @@
 # Expense Tracker REST API – Intermediate Maven Project
 
-A real-world learning project built with **Java 21, Maven, Spring Boot, Spring Data JPA and MySQL**. It demonstrates a layered application, REST API design, validation, exception handling, persistence, automated tests, Docker and CI.
+A real-world learning project built with **Java 21, Maven, Spring Boot, Spring Data JPA and MySQL**. It demonstrates a layered application, REST API design, validation, exception handling, persistence, automated tests, Docker and CI. 
 
 ## 1. Features
 
